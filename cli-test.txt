@@ -1,0 +1,6 @@
+Git Command Line Practice
+
+Name: Dylan Lemond
+Date: 02-2-2026
+
+This file was added and committed using the terminal.
